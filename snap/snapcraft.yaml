@@ -1,8 +1,8 @@
 name: lunacd-megacmd
 title: MEGAcmd
 base: core24 # On core24 to get pcre3
-version: '2.5.2'
-license: Proprietary
+version: '2.6.0'
+license: BSD-3-Clause
 summary: Command Line Interactive and Scriptable Application to access MEGA
 description: |
   MEGAcmd provides non UI access to MEGA services. It intends to offer all the
@@ -128,11 +128,7 @@ parts:
       craftctl default
       git am "${CRAFT_PROJECT_DIR}/patches/0001-Skip-cloning-vcpkg-if-VCPKG_ROOT-is-not-set.patch"
       git am "${CRAFT_PROJECT_DIR}/patches/0002-Fix-pkgconfig-support-for-pcre.patch"
-      git am "${CRAFT_PROJECT_DIR}/patches/0003-Update-sdk-to-fix-non-vcpkg-support-for-icu.patch"
-      git am "${CRAFT_PROJECT_DIR}/patches/0004-Respect-SNAP-when-invoking-server.patch"
-
-      # The change is in a submodule
-      cd sdk && git am < "${CRAFT_PROJECT_DIR}/patches/0001-Fix-non-vcpkg-support-for-icu.patch"
+      git am "${CRAFT_PROJECT_DIR}/patches/0003-Respect-SNAP-when-invoking-server.patch"
 
     override-prime: |
       craftctl default
