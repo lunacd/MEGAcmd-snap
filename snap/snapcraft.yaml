@@ -1,7 +1,7 @@
 name: lunacd-megacmd
 title: MEGAcmd
 base: core24 # On core24 to get pcre3
-version: '2.6.0'
+version: '2.7.0'
 license: BSD-3-Clause
 summary: Command Line Interactive and Scriptable Application to access MEGA
 description: |

@@ -1,4 +1,4 @@
-From c9c774f6d6eb960e99c0e48e8623587b6c052bc6 Mon Sep 17 00:00:00 2001
+From 7648ac0d3360fc9033ae60a2dc9714c59310ebf3 Mon Sep 17 00:00:00 2001
 From: Haowen Liu <liu.haowen.andy@gmail.com>
 Date: Mon, 20 Jul 2026 20:06:14 -0400
 Subject: [PATCH 2/3] Fix pkgconfig support for pcre
